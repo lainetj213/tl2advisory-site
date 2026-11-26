@@ -20,13 +20,11 @@
 <meta property="og:image:alt" content="tl2. Make the next move a better one.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#101e2a">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/vendor/inter-gf-v20/inter.css">
 <script>var t="navy";try{t=localStorage.getItem("tl2-theme")||"navy"}catch(e){}if(t!=="black")document.documentElement.setAttribute("data-theme",t)</script>
 <link rel="stylesheet" href="styles.css">
 <link rel="alternate" type="application/rss+xml" title="TL2 Read" href="news/feed.xml">
-<script data-goatcounter="https://tl2advisory.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://tl2advisory.goatcounter.com/count" async src="assets/vendor/goatcounter-2.7.0/count.js" integrity="sha384-ibA+WLRCY3W4rrf/Qi6Z02iu3FWDJOW41oKXAKzGUka17bnDTswba03X3emshpZS"></script>
 </head>
 <body>
 <header class="site">
@@ -148,11 +146,10 @@
 <footer class="site">
   <p class="motto">Numbers built to be challenged.</p>
   <p>TL II Strategic Advisory LLC &middot; Cincinnati &middot; Veteran-Owned <span role="img" aria-label="U.S. flag">🇺🇸</span></p>
-  <p>&copy; <span id="yr">2026</span><!-- <span class="ver">v35 · 2026.10.23</span> --></p>
+  <p>&copy; <span id="yr">2026</span><!-- <span class="ver">v36 · 2026.11.26</span> --></p>
 </footer>
 
 <script>
-/* Sweep: 8 by 8, ten surprises; the first tap is always safe. */
 (function () {
   document.getElementById('yr').textContent = new Date().getFullYear();
   var FLAG = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4.8 2.6h7.4l-2 3 2 3H4.8z" fill="#D4621A"/></svg>';
@@ -248,7 +245,6 @@
     var b = e.target.closest('.cell'); if (!b) return;
     e.preventDefault(); if (!longPressed) toggleFlag(+b.dataset.i);
   });
-  // Whatever cell takes focus (click, right-click, touch) becomes the one Tab stop.
   grid.addEventListener('focusin', function (e) {
     var b = e.target.closest('.cell'); if (!b) return;
     cells.forEach(function (x) { x.tabIndex = -1; }); b.tabIndex = 0;
@@ -272,8 +268,6 @@
 })();
 </script>
 <script>
-/* Weekly strip: three reference numbers from data/rates.json and data/fx.json, the same files and staleness rules as Signal.
-   A row past its window reads "not updated since"; a missing file drops its rows; no current row keeps the strip hidden. */
 (function () {
   var box = document.getElementById('week'), list = document.getElementById('week-list'), asof = document.getElementById('week-asof');
   if (!box) return;
@@ -283,7 +277,7 @@
   var rows = [], fresh = 0;
   function ok(v) { return typeof v === 'number' && isFinite(v) && v > 0 && v < 1e6; }
   function add(label, value, date, staleDays, href, suffix) {
-    var d = real(date); if (d && d - new Date() > 864e5) d = null; /* a future date is a bad date, never "fresh" */
+    var d = real(date); if (d && d - new Date() > 864e5) d = null;
     var old = !d || Math.floor((new Date() - d) / 864e5) > staleDays;
     var dt = document.createElement('dt'), a = document.createElement('a'); a.href = href; a.textContent = label; dt.appendChild(a);
     var dd = document.createElement('dd'); dd.textContent = value;
@@ -302,7 +296,7 @@
     f.forEach(function (s) {
       if (s.id === 'EUR' && ok(s.usd_per_unit)) add('1 euro', '$' + s.usd_per_unit.toFixed(4), s.date, 19, 'signal.html');
     });
-    if (!rows.length || !fresh) return; /* nothing current: stay hidden here; Signal still shows the dated stale view */
+    if (!rows.length || !fresh) return;
     rows.forEach(function (e) { list.appendChild(e); });
     asof.textContent = 'Each as of the date shown.';
     box.hidden = false;

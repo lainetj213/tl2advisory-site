@@ -20,13 +20,11 @@
 <meta property="og:image:alt" content="tl2. Make the next move a better one.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#101e2a">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/vendor/inter-gf-v20/inter.css">
 <script>var t="navy";try{t=localStorage.getItem("tl2-theme")||"navy"}catch(e){}if(t!=="black")document.documentElement.setAttribute("data-theme",t)</script>
 <link rel="stylesheet" href="styles.css">
 <link rel="alternate" type="application/rss+xml" title="TL2 Read" href="news/feed.xml">
-<script data-goatcounter="https://tl2advisory.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://tl2advisory.goatcounter.com/count" async src="assets/vendor/goatcounter-2.7.0/count.js" integrity="sha384-ibA+WLRCY3W4rrf/Qi6Z02iu3FWDJOW41oKXAKzGUka17bnDTswba03X3emshpZS"></script>
 </head>
 <body>
 <header class="site">
@@ -102,13 +100,10 @@
 <footer class="site">
   <p class="motto">Numbers built to be challenged.</p>
   <p>TL II Strategic Advisory LLC &middot; Cincinnati &middot; Veteran-Owned <span role="img" aria-label="U.S. flag">🇺🇸</span></p>
-  <p>&copy; <span id="yr">2026</span><!-- <span class="ver">v35 · 2026.10.23</span> --></p>
+  <p>&copy; <span id="yr">2026</span><!-- <span class="ver">v36 · 2026.11.26</span> --></p>
 </footer>
 
 <script>
-/* AI Signal public cut: reads data/ai_signal.json (approved items only). Staleness judged at load against as_of.
-   Local preview of an unapproved draft: signal.html?draft=1, honored only on localhost / 127.0.0.1 under
-   `build_signals.py preview`. Drafts live outside the site tree; on the live host the flag is ignored. */
 (function () {
   var STALE_DAYS = 10;
   var box = document.getElementById('ai-signal'), list = document.getElementById('ai-list');
@@ -143,11 +138,10 @@
       else asof.textContent = 'Week of ' + fmt(d, true);
       box.hidden = false;
     })
-    .catch(function () { /* no data file: the panel stays hidden */ });
+    .catch(function () {   });
 })();
-/* Rates reference: reads data/rates.json. Each rate shows its own close date (Tom 2026.10.13 19:33); staleness is judged per rate, at load. */
 (function () {
-  var STALE_DAYS = 12, STALE_BY_ID = { DPRIME: 23 }; /* a weekly build can reach 10 to 11 days; the Board posts prime late, and the builder allows it 21 */
+  var STALE_DAYS = 12, STALE_BY_ID = { DPRIME: 23 };
   var box = document.getElementById('rates'), list = document.getElementById('rates-list'), asof = document.getElementById('rates-asof');
   function day(s) { var p = String(s || '').split('-'); return p.length === 3 ? new Date(+p[0], +p[1] - 1, +p[2], 12) : null; }
   function fmt(d) { return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }); }
@@ -173,12 +167,10 @@
       else asof.textContent = 'Each rate as of the date shown. Changes in percentage points.';
       box.hidden = false;
     })
-    .catch(function () { /* no data file: the strip stays hidden */ });
+    .catch(function () {   });
 })();
 </script>
 <script>
-/* FX reference: reads data/fx.json. Each rate keeps its own date. H.10 is weekly and lands after the Monday job, so a
-   current row can be 17 days old just before the next push; a row more than 19 days old reads "not updated since". */
 (function () {
   var NAMES = { CAD: 'Canadian dollar', GBP: 'British pound', EUR: 'Euro', JPY: 'Japanese yen', CNY: 'Chinese yuan' };
   var STALE = 19, box = document.getElementById('fx'), body = document.getElementById('fx-list'), asof = document.getElementById('fx-asof');
@@ -210,7 +202,7 @@
       if (!fresh) box.classList.add('stale');
       box.hidden = false;
     })
-    .catch(function () { /* no data file: the panel stays hidden */ });
+    .catch(function () {   });
 })();
 </script>
 <script src="site.js"></script>
