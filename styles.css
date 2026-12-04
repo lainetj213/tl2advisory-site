@@ -282,3 +282,10 @@ nav.top > a:last-child { margin-right: auto; }
 .read-cards h2 a { color: var(--text); }
 .read-h { font-family: var(--serif); font-weight: 600; font-size: 1.15rem; margin: 0 0 4px; }
 .read-h .read-rss { font-family: var(--sans); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-left: 10px; vertical-align: middle; }
+
+.ideas.cards.trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ideas.cards.trio p { font-size: 0.9rem; }
+.next-list { list-style: none; padding: 0; margin: 20px auto 0; max-width: 440px; text-align: left; border-bottom: 1px solid var(--line); }
+.next-list li { display: flex; align-items: center; justify-content: space-between; gap: 14px; border-top: 1px solid var(--line); padding: 13px 2px; font-weight: 600; }
+.next-list .tag { margin-left: 0; flex: none; }
+@media (max-width: 640px) { .ideas.cards.trio { grid-template-columns: 1fr; } }
