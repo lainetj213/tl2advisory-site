@@ -1,9 +1,30 @@
 {
   "signal": "ai_signal",
-  "as_of": "2026-10-20",
+  "as_of": "2026-12-07",
   "status": "published",
   "source": "TL2 summaries of public reporting; each item links to its source.",
   "items": [
+    {
+      "headline": "Nearly half of organizations in a Gartner survey overspent their first 2026 AI budgets",
+      "line": "CFO Dive reports that 47% of organizations in Gartner's survey of 150 CFOs and finance executives exceeded their initial 2026 AI budgets, and 54% of finance leaders plan to use SG&A headcount and budget reductions to fund higher AI spending in 2027.",
+      "link": "https://www.cfodive.com/news/workforce-cuts-help-fund-cfos-ai-investments-gartner/875942/",
+      "source": "CFO Dive",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Federal law bars passing data center power costs to other customers",
+      "line": "TechCrunch reports that the newly signed Bipartisan American Affordability and Jobs Act prohibits data centers from shifting interconnection and electrical generation costs onto other ratepayers.",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "TechCrunch",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "National security vendors asked to inventory and replace older cryptography",
+      "line": "CyberScoop reports that the NSA asked owners, operators and vendors of U.S. national security systems to speed their move to post-quantum cryptography, while NSA, CISA and the Office of the National Cyber Director said recent advances do not present an immediate and widespread threat to cryptography in use.",
+      "link": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/",
+      "source": "CyberScoop",
+      "date": "2026-12-02"
+    },
     {
       "headline": "Anthropic says the junior share of its technical hires fell to 9%",
       "line": "Anthropic says the junior share of its technical hires fell from 27% to 9%, and that by August its employees' interactive AI agent hours outnumbered their own working hours six to one.",
@@ -38,27 +59,6 @@
       "link": "https://research.meta.ai/blog/muse-spark-open",
       "source": "Meta",
       "date": "2026-10-15"
-    },
-    {
-      "headline": "White House names its intelligence chief to lead its new AI task force",
-      "line": "NPR reports President Trump named Director of National Intelligence Jay Clayton to lead a new \"Super Intelligence Force\" that will coordinate the federal government's work with AI companies and other groups.",
-      "link": "https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump",
-      "source": "NPR",
-      "date": "2026-10-04"
-    },
-    {
-      "headline": "Gemini 4 Argon's opening price doubles after launch",
-      "line": "Google says Argon starts at $2 per million input tokens and $10 per million output tokens, rising to $4 and $20 after an introductory period; early access is limited to cyber defenders and trusted testers.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-      "source": "Google",
-      "date": "2026-09-30"
-    },
-    {
-      "headline": "Report: Oracle signs a $7 billion, five-year compute deal with Tencent",
-      "line": "Citing the Financial Times, The Next Web says the roughly 100,000 chips sit in Oracle data centers in Southeast Asia, with about 30% paid upfront; the report is unconfirmed.",
-      "link": "https://thenextweb.com/news/tencent-oracle-100000-ai-chips-7bn-lease-ft",
-      "source": "The Next Web",
-      "date": "2026-10-02"
     }
   ]
 }
