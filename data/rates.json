@@ -1,7 +1,7 @@
 {
   "signal": "rates",
-  "as_of": "2026-12-17",
-  "built": "2026-12-18T18:00:06",
+  "as_of": "2026-12-18",
+  "built": "2026-12-21T18:00:04",
   "cadence": "weekly build; daily series, last available close",
   "source": "Board of Governors of the Federal Reserve System, H.15 Selected Interest Rates",
   "series": [
@@ -9,10 +9,10 @@
       "id": "DGS10",
       "label": "10-year Treasury",
       "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity",
-      "value": 4.99,
-      "date": "2026-12-17",
-      "chg_week": 0.06,
-      "chg_year": 0.83,
+      "value": 4.98,
+      "date": "2026-12-18",
+      "chg_week": 0.1,
+      "chg_year": 0.86,
       "unit": "percent",
       "url": "https://www.federalreserve.gov/releases/h15/"
     },
@@ -21,9 +21,9 @@
       "label": "2-year Treasury",
       "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity",
       "value": 4.81,
-      "date": "2026-12-17",
-      "chg_week": 0.03,
-      "chg_year": 1.32,
+      "date": "2026-12-18",
+      "chg_week": 0.07,
+      "chg_year": 1.35,
       "unit": "percent",
       "url": "https://www.federalreserve.gov/releases/h15/"
     },
